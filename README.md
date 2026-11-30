@@ -1,27 +1,27 @@
-# 一种类似于 Boosting 或者 Pipeline 思想的 AI Agent 辅助写作工作流
+# An AI Agent-Assisted Writing Workflow Inspired by Boosting or Pipelines
 
-[中文](README.md) | [English](README.en.md)
+[English](README.md) | [中文](README.zh-CN.md)
 
-本项目整理一套实际使用过的 AI 辅助写作方法。
+This repository documents AI-assisted writing methods used in practice.
 
-目前主要的想法是多个 Skill 在工作逻辑上的组合，以及可以用自己的文本、工具和约束来得到符合本人文风的文字。
+The main idea is to combine multiple Skills within a workflow, using your own texts, tools, and constraints to produce writing that matches your style.
 
-## 方法文档
+## Method Documents
 
-- [从任务输入到交付验收](docs/01-writing-workflow.md)
-- [Skills 编排与交接](docs/02-skill-orchestration.md)
-- [文风定量画像](docs/03-style-measurement.md)
-- [修订与交付验收](docs/04-revision-and-acceptance.md)
-- [方法效果评估与空白记录模板](docs/05-evaluation.md)
+- [From Task Input to Delivery Review](docs/01-writing-workflow.md)
+- [Skill Orchestration and Handoffs](docs/02-skill-orchestration.md)
+- [Quantitative Writing-Style Profile](docs/03-style-measurement.md)
+- [Revision and Delivery Review](docs/04-revision-and-acceptance.md)
+- [Evaluating the Methods and a Blank Record Template](docs/05-evaluation.md)
 
-## 数据与引用边界
+## Data and Source Boundaries
 
-项目中只使用了重新编写的虚构示例和通用方法。
+The project uses only rewritten fictional examples and general methods.
 
-有关定量的章节用了虚构的示意数值。
+The figures in the quantitative sections are fictional illustrations.
 
-实际使用了多个第三方的写作相关的 Skills，记录了名称、来源链接和核验日期；能确认的上游提交、版本和许可一并记录，无法确认的标为未知。没有复制他们的提示词。
+Several third-party writing Skills are used. Their names, source links, and verification dates are recorded. Where available, upstream commits, versions, and licenses are also recorded; otherwise, they are marked as unknown. Their prompts are not copied.
 
-## 许可
+## License
 
-本仓库原创方法文档采用 [知识共享署名 4.0 国际许可协议（CC BY 4.0）](LICENSE)；引用的第三方 Skills 及其原始材料不在此许可范围内。
+Original method documentation in this repository is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE). Third-party Skills and their original materials are not covered.
