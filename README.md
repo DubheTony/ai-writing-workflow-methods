@@ -1,4 +1,4 @@
-# An AI Agent-Assisted Writing Workflow Inspired by Boosting or Pipelines
+# AI Writing Workflows — Skill Orchestration and Personal Writing Style
 
 [English](README.md) | [中文](README.zh-CN.md)
 
