@@ -2,7 +2,7 @@
 
 [English](README.md) | [中文](README.zh-CN.md)
 
-This repository documents a transferable AI-assisted writing workflow, from task framing and source handling through drafting, revision, and delivery review.
+This repository is an executable handbook for a transferable AI-assisted writing workflow, from task framing and source handling through drafting, revision, and delivery review. It includes task-routing guidance, step-by-step procedures, checklists, and blank templates.
 
 The workflow selects only the steps and tools a task needs rather than requiring the same set of Skills every time. The lead agent remains responsible for task decisions, drafting, review, and synthesis; specialized tools provide analysis or focused capabilities without replacing the lead agent's judgment about facts, user constraints, and the final text. The method documents use generic workflows and fictional examples, not personal writing samples or machine-specific configuration.
 
